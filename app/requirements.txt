@@ -1,0 +1,24 @@
+cd ~/Montelukast_NeuroSafety
+
+cat > requirements.txt <<'EOF'
+pandas
+numpy
+matplotlib
+seaborn
+scipy
+scikit-learn
+spacy
+biopython
+jupyter
+ipykernel
+streamlit
+plotly
+EOF
+
+cat > app/requirements.txt <<'EOF'
+streamlit
+pandas
+plotly
+EOF
+
+python -m spacy download en_core_web_sm

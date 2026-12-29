@@ -1,0 +1,25 @@
+PubMed search strategy
+======================
+
+(
+    montelukast[Title/Abstract]
+    OR Singulair[Title/Abstract]
+)
+AND
+(
+    neuropsychiatric[Title/Abstract]
+    OR depression[Title/Abstract]
+    OR anxiety[Title/Abstract]
+    OR nightmare[Title/Abstract]
+    OR insomnia[Title/Abstract]
+    OR suicidal[Title/Abstract]
+    OR aggression[Title/Abstract]
+    OR behavioral[Title/Abstract]
+    OR behavioural[Title/Abstract]
+    OR sleep[Title/Abstract]
+)
+
+Total records found: 269
+Records retrieved: 200
+Abstracts saved: 180
+Collection date: 2026-11-20 20:05:02.966370
